@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Pour toi ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: "Arial", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 40px;
+            text-align: center;
+            line-height: 1.7;
+            font-size: 18px;
+            color: #333;
+            z-index: 2;
+        }
+
+        .heart {
+            position: absolute;
+            color: red;
+            font-size: 20px;
+            animation: float 8s linear infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(1);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <p>
+        Je voulais t'écrire un message simple… mais j'ai réalisé que penser à toi, c'est jamais simple 😄  
+        Parce que dès que je pense à toi, je me mets à sourire comme un idiot, à repenser à ta voix, 
+        à tes expressions, à ces petits moments où tu fais absolument rien de spécial mais où, 
+        bizarrement, tout devient parfait.
+    </p>
+
+    <p>
+        Je voulais aussi te dire que tu es supposément devenu une partie de mon quotidien. 
+        Genre vraiment. Mon cerveau a décidé que tout était mieux quand tu es dedans : 
+        les journées nulles, les journées normales, les bonnes journées… surtout les bonnes.
+    </p>
+
+    <p>
+        Même quand je suis fatigué, de mauvaise humeur ou un peu perdu, penser à toi me remet en droit.
+        Et puis soyons honnêtes deux secondes : tu es belle, drôle, un peu folle (juste ce qu'il faut),
+        responsable attachée… et parfois insupportable.  
+        Mais mon insupportable préféré ❤️😌
+    </p>
+
+    <p>
+        Et malgré ça — ou plutôt grâce à ça — je t'aime encore plus.
+        Bref, ce message n'a pas vraiment de mais précis, à part te rappeler que tu comptes énormément pour moi,
+        que tu me rends heureux, et que si l'amour était un sport olympique, nous on aurait déjà au moins une médaille
+        parce qu'on est parfait ensemble.
+    </p>
+</div>
+
+<!-- Cœurs animés -->
+<script>
+    const heartsCount = 25;
+
+    for (let i = 0; i < heartsCount; i++) {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        heart.style.fontSize = (15 + Math.random() * 25) + "px";
+        document.body.appendChild(heart);
+    }
+</script>
+
+</body>
+</html>
